@@ -1,0 +1,71 @@
+# 编译文件和构建目录
+build/
+*.o
+*.so
+*.a
+*.out
+*.exe
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# 模型文件和大文件
+*.pt
+*.pth
+*.weights
+*.onnx
+*.engine
+*.trt
+*.bin
+*.wts
+
+# 数据文件
+*.zip
+*.tar.gz
+*.7z
+*.rar
+*.h5
+*.npy
+*.jpg
+*.png
+*.jpeg
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# 日志和输出
+logs/
+runs/
+output/
+results/
+checkpoints/
+*.log
+tensorboard/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 其他
+.DS_Store
+Thumbs.db
