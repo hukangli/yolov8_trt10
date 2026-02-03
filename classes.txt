@@ -1,0 +1,12 @@
+jizhitangjiang_box
+qiguanyanwan_box
+jizhitangjiang_bottle
+qiguanyanwan_bottle
+wahaha_bottle
+water_bottle
+bottle
+cup
+apple
+orange
+table
+toothbrush
